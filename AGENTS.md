@@ -43,3 +43,8 @@ overwrites have already lost a day of decisions once (a mirroring restore rolled
   that wrote them.
 - No em dashes, in prose or in code, and no two hyphens between spaces standing in for one.
 - The default branch is `master`; do not rename it or suggest renaming it.
+
+## Releases
+
+Only Mortaro releases (D1761), with `spite_compiler/scripts/release.sh`. No agent, in any Spite repository, runs that
+script, creates a tag or a release, or calls `gh release create`.
