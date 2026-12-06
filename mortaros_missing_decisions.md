@@ -189,6 +189,7 @@ as the compiler's own under D509 and D1758. What is left changes what a program 
 - D3780 to D3782 (batch te1, spite_compiler#458, #460, #257): a non-UTF-8 source file names the bad byte, its offset and column; a refused shrink names the functions it goes through; `scripts/release.sh` (next version after the last `v` tag, fixed point, suite, tag, publish; no seed step, per D1764 and D1887). Also stale: #455 (D3560 made two loaded folders of one last name one root, so there is no error to word) and #257's seed box. To confirm.
 - D3800 to D3802 (batch tf3, spite_compiler#731, #732, #730): a name in `attributes["..."]` is a read; a file asked about before it is read is seen with its declaration fixes, so one compile reports everything; a known list of attributes or functions read whole is held in a real local.
 - D3803 (batch tf3, spite_compiler#735): a private attribute is named by text (`attributes["_x"]`) from any function of its own class; outside, the refusal says it is private.
+- D3990 to D3999 (batch fx1, spite_compiler#25): lone holes written as the value; switches with one plain form (and the two `_:` boxes stale under D1770); repeated enum values, union members and dictionary entries; absolute and overlapping loads; singleton bindings; constructors as arguments; more calls by name (`set_at`, through a type or union, getters on a receiver, `get_attribute`, `_memory`); generic lines, missing colons, bit operators and `a ? b : c` in their plain shapes; a conversion's parameter named `from`; template and preset names.
 
 ## Open
 
